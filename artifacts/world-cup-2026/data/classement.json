@@ -1,0 +1,31 @@
+[
+  { "nom": "USA",          "drapeau": "🇺🇸",  "groupe": "A", "joues": 1, "victoires": 1, "nuls": 0, "defaites": 0, "buts": 2, "butsEncaisses": 1, "points": 3 },
+  { "nom": "Mexique",      "drapeau": "🇲🇽",  "groupe": "A", "joues": 1, "victoires": 0, "nuls": 1, "defaites": 0, "buts": 0, "butsEncaisses": 0, "points": 1 },
+  { "nom": "Pays-Bas",     "drapeau": "🇳🇱",  "groupe": "A", "joues": 1, "victoires": 0, "nuls": 1, "defaites": 0, "buts": 0, "butsEncaisses": 0, "points": 1 },
+  { "nom": "Canada",       "drapeau": "🇨🇦",  "groupe": "A", "joues": 1, "victoires": 0, "nuls": 0, "defaites": 1, "buts": 1, "butsEncaisses": 2, "points": 0 },
+
+  { "nom": "France",       "drapeau": "🇫🇷",  "groupe": "B", "joues": 1, "victoires": 1, "nuls": 0, "defaites": 0, "buts": 3, "butsEncaisses": 1, "points": 3 },
+  { "nom": "Angleterre",   "drapeau": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "groupe": "B", "joues": 1, "victoires": 0, "nuls": 1, "defaites": 0, "buts": 2, "butsEncaisses": 2, "points": 1 },
+  { "nom": "Sénégal",      "drapeau": "🇸🇳",  "groupe": "B", "joues": 1, "victoires": 0, "nuls": 1, "defaites": 0, "buts": 2, "butsEncaisses": 2, "points": 1 },
+  { "nom": "Iran",         "drapeau": "🇮🇷",  "groupe": "B", "joues": 1, "victoires": 0, "nuls": 0, "defaites": 1, "buts": 1, "butsEncaisses": 3, "points": 0 },
+
+  { "nom": "Brésil",       "drapeau": "🇧🇷",  "groupe": "C", "joues": 1, "victoires": 1, "nuls": 0, "defaites": 0, "buts": 2, "butsEncaisses": 0, "points": 3 },
+  { "nom": "Suisse",       "drapeau": "🇨🇭",  "groupe": "C", "joues": 1, "victoires": 0, "nuls": 1, "defaites": 0, "buts": 1, "butsEncaisses": 1, "points": 1 },
+  { "nom": "Serbie",       "drapeau": "🇷🇸",  "groupe": "C", "joues": 1, "victoires": 0, "nuls": 1, "defaites": 0, "buts": 1, "butsEncaisses": 1, "points": 1 },
+  { "nom": "Cameroun",     "drapeau": "🇨🇲",  "groupe": "C", "joues": 1, "victoires": 0, "nuls": 0, "defaites": 1, "buts": 0, "butsEncaisses": 2, "points": 0 },
+
+  { "nom": "Espagne",      "drapeau": "🇪🇸",  "groupe": "D", "joues": 1, "victoires": 1, "nuls": 0, "defaites": 0, "buts": 3, "butsEncaisses": 0, "points": 3 },
+  { "nom": "Allemagne",    "drapeau": "🇩🇪",  "groupe": "D", "joues": 1, "victoires": 1, "nuls": 0, "defaites": 0, "buts": 2, "butsEncaisses": 1, "points": 3 },
+  { "nom": "Japon",        "drapeau": "🇯🇵",  "groupe": "D", "joues": 1, "victoires": 0, "nuls": 0, "defaites": 1, "buts": 1, "butsEncaisses": 2, "points": 0 },
+  { "nom": "Costa Rica",   "drapeau": "🇨🇷",  "groupe": "D", "joues": 1, "victoires": 0, "nuls": 0, "defaites": 1, "buts": 0, "butsEncaisses": 3, "points": 0 },
+
+  { "nom": "Argentine",    "drapeau": "🇦🇷",  "groupe": "E", "joues": 0, "victoires": 0, "nuls": 0, "defaites": 0, "buts": 0, "butsEncaisses": 0, "points": 0 },
+  { "nom": "Australie",    "drapeau": "🇦🇺",  "groupe": "E", "joues": 0, "victoires": 0, "nuls": 0, "defaites": 0, "buts": 0, "butsEncaisses": 0, "points": 0 },
+  { "nom": "Pologne",      "drapeau": "🇵🇱",  "groupe": "E", "joues": 0, "victoires": 0, "nuls": 0, "defaites": 0, "buts": 0, "butsEncaisses": 0, "points": 0 },
+  { "nom": "Arabie Saoudite", "drapeau": "🇸🇦", "groupe": "E", "joues": 0, "victoires": 0, "nuls": 0, "defaites": 0, "buts": 0, "butsEncaisses": 0, "points": 0 },
+
+  { "nom": "Portugal",     "drapeau": "🇵🇹",  "groupe": "F", "joues": 0, "victoires": 0, "nuls": 0, "defaites": 0, "buts": 0, "butsEncaisses": 0, "points": 0 },
+  { "nom": "Uruguay",      "drapeau": "🇺🇾",  "groupe": "F", "joues": 0, "victoires": 0, "nuls": 0, "defaites": 0, "buts": 0, "butsEncaisses": 0, "points": 0 },
+  { "nom": "Ghana",        "drapeau": "🇬🇭",  "groupe": "F", "joues": 0, "victoires": 0, "nuls": 0, "defaites": 0, "buts": 0, "butsEncaisses": 0, "points": 0 },
+  { "nom": "Corée du Sud", "drapeau": "🇰🇷",  "groupe": "F", "joues": 0, "victoires": 0, "nuls": 0, "defaites": 0, "buts": 0, "butsEncaisses": 0, "points": 0 }
+]

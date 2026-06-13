@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "5822c543-29de-41c7-bdf7-fdf536a71ccc"
+      }
+    },
+    "android": {
+      "package": "com.mayoba.coupedumonde2026"
+    }
+  }
+}
